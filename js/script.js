@@ -14,7 +14,7 @@ $(function () {
 
 function mostrarPrecios1() {
         var precios = document.getElementById("precios1");
-        if (precios.style.display === "none") {
+        if (window.getComputedStyle(precios).display === "none") {
           precios.style.display = "block";
         } else {
           precios.style.display = "none";
@@ -23,7 +23,7 @@ function mostrarPrecios1() {
 
 function mostrarPrecios2() {
         var precios = document.getElementById("precios2");
-        if (precios.style.display === "none") {
+        if (window.getComputedStyle(precios).display === "none") {
           precios.style.display = "block";
         } else {
           precios.style.display = "none";
@@ -33,7 +33,7 @@ function mostrarPrecios2() {
 
  function mostrarPrecios3() {
         var precios = document.getElementById("precios3");
-        if (precios.style.display === "none") {
+        if (window.getComputedStyle(precios).display === "none") {
           precios.style.display = "block";
         } else {
           precios.style.display = "none";
@@ -42,7 +42,7 @@ function mostrarPrecios2() {
 
   function mostrarPrecios4() {
         var precios = document.getElementById("precios4");
-        if (precios.style.display === "none") {
+        if (window.getComputedStyle(precios).display === "none") {
           precios.style.display = "block";
         } else {
           precios.style.display = "none";
@@ -51,7 +51,7 @@ function mostrarPrecios2() {
      
 function mostrarPrecios5() {
         var precios = document.getElementById("precios5");
-        if (precios.style.display === "none") {
+        if (window.getComputedStyle(precios).display === "none") {
           precios.style.display = "block";
         } else {
           precios.style.display = "none";
@@ -60,7 +60,7 @@ function mostrarPrecios5() {
      
 function mostrarPrecios6() {
         var precios = document.getElementById("precios6");
-        if (precios.style.display === "none") {
+        if (window.getComputedStyle(precios).display === "none") {
           precios.style.display = "block";
         } else {
           precios.style.display = "none";
@@ -69,7 +69,7 @@ function mostrarPrecios6() {
 
 function mostrarPrecios7() {
         var precios = document.getElementById("precios7");
-        if (precios.style.display === "none") {
+        if (window.getComputedStyle(precios).display === "none") {
           precios.style.display = "block";
         } else {
           precios.style.display = "none";
@@ -78,7 +78,7 @@ function mostrarPrecios7() {
       
 function mostrarPrecios8() {
         var precios = document.getElementById("precios8");
-        if (precios.style.display === "none") {
+        if (window.getComputedStyle(precios).display === "none") {
           precios.style.display = "block";
         } else {
           precios.style.display = "none";
@@ -87,7 +87,7 @@ function mostrarPrecios8() {
      
 function mostrarPrecios9() {
         var precios = document.getElementById("precios9");
-        if (precios.style.display === "none") {
+        if (window.getComputedStyle(precios).display === "none") {
           precios.style.display = "block";
         } else {
           precios.style.display = "none";
@@ -96,7 +96,7 @@ function mostrarPrecios9() {
 
 function mostrarPrecios10() {
         var precios = document.getElementById("precios10");
-        if (precios.style.display === "none") {
+        if (window.getComputedStyle(precios).display === "none") {
           precios.style.display = "block";
         } else {
           precios.style.display = "none";
@@ -105,7 +105,7 @@ function mostrarPrecios10() {
 
 function mostrarPrecios11() {
         var precios = document.getElementById("precios11");
-        if (precios.style.display === "none") {
+        if (window.getComputedStyle(precios).display === "none") {
           precios.style.display = "block";
         } else {
           precios.style.display = "none";
@@ -114,7 +114,7 @@ function mostrarPrecios11() {
 
 function mostrarPrecios12() {
         var precios = document.getElementById("precios12");
-        if (precios.style.display === "none") {
+        if (window.getComputedStyle(precios).display === "none") {
           precios.style.display = "block";
         } else {
           precios.style.display = "none";
@@ -123,7 +123,7 @@ function mostrarPrecios12() {
      
 function mostrarPrecios13() {
         var precios = document.getElementById("precios13");
-        if (precios.style.display === "none") {
+        if (window.getComputedStyle(precios).display === "none") {
           precios.style.display = "block";
         } else {
           precios.style.display = "none";
@@ -132,7 +132,7 @@ function mostrarPrecios13() {
 
 function mostrarPrecios14() {
         var precios = document.getElementById("precios14");
-        if (precios.style.display === "none") {
+        if (window.getComputedStyle(precios).display === "none") {
           precios.style.display = "block";
         } else {
           precios.style.display = "none";
